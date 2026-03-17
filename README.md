@@ -1,0 +1,3 @@
+# migo
+
+Simple project scaffold.
